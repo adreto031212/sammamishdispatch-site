@@ -4,6 +4,9 @@
 
 ## Key pages
 - [This week in Sammamish](https://www.sammamishdispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [Sammamish road closures this week](https://www.sammamishdispatch.com/road-closures/): planned road, lane, ramp and transit closures, each with its agency notice
+- [Things to do in Sammamish this weekend](https://www.sammamishdispatch.com/this-weekend/): Friday to Sunday, dated and linked to each organizer
+- [What's being built in Sammamish](https://www.sammamishdispatch.com/whats-being-built/): land-use applications, hearings and comment deadlines by street and file number
 - [Sammamish news](https://www.sammamishdispatch.com/news/): every story, newest first
 - [Reader asked](https://www.sammamishdispatch.com/asked/): readers' questions answered from the public record
 - [Standards](https://www.sammamishdispatch.com/standards/): publisher, sources, sponsors, corrections
